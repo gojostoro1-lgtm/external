@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>أثر - Athar | تحويل المشاعر إلى حسنات</title>
+    
+    <!-- وصف الموقع وتحسين SEO -->
+    <meta name="description" content="حوّل مشاعرك اليومية إلى عمل صالح مع تطبيق أثر. اختر حالتك الشعورية واحصل على آية وتحدي عملي ليزيد رصيد حسناتك.">
+    <meta name="keywords" content="أثر, تطبيق إسلامي, مشاعر, حسنات, قرآن, تحديات, أعمال صالحة">
+    <meta name="author" content="تطبيق أثر">
+    
+    <!-- Open Graph للشبكات الاجتماعية -->
+    <meta property="og:title" content="أثر - Athar | تحويل المشاعر إلى حسنات">
+    <meta property="og:description" content="حوّل مشاعرك اليومية إلى عمل صالح مع تطبيق أثر.">
+    <meta property="og:image" content="https://athar-app.example.com/og-image.png">
+    <meta property="og:url" content="https://athar-app.example.com">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_AR">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="أثر - Athar | تحويل المشاعر إلى حسنات">
+    <meta name="twitter:description" content="حوّل مشاعرك اليومية إلى عمل صالح مع تطبيق أثر.">
+    
+    <!-- ألوان المتصفح والمظهر -->
+    <meta name="theme-color" content="#0a5c36">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="أثر">
+    
+    <!-- الأيقونات -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕌</text></svg>">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    
+    <!-- Manifest للتطبيق التقدمي -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- الخطوط -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+          integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" 
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- الأنماط -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- تحميل مسبق للموارد المهمة -->
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" as="style">
+</head>
+<body>
+    <!-- شاشة التحميل الأولية -->
+    <div class="loading-overlay" style="display: none;">
+        <div class="loader"></div>
+    </div>
+    
+    <!-- الخلفية الزخرفية الإسلامية الهندسية -->
+    <div class="islamic-pattern" aria-hidden="true"></div>
+    
+    <!-- التطبيق الرئيسي -->
+    <div class="container">
+        <!-- الهيدر -->
+        <header class="app-header" role="banner">
+            <div class="logo-container">
+                <div class="logo-icon" role="img" aria-label="أيقونة مسجد">🕌</div>
+                <div class="logo-text-container">
+                    <h1 class="logo-text">أثر</h1>
+                    <span class="logo-subtext">Athar</span>
+                </div>
+            </div>
+            
+            <div class="counter-container">
+                <div class="counter-label">حسناتك الجارية</div>
+                <div class="counter-value" id="counter" aria-live="polite">0</div>
+            </div>
+        </header>
+        
+        <!-- الشعار والتعريف -->
+        <section class="hero-section" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h2 id="hero-title" class="hero-title">حوّل مشاعرك إلى أثر صالح</h2>
+                <p class="hero-description">
+                    اختر حالتك الشعورية الآن، وسنساعدك على تحويلها إلى عمل صالح يبقى أثره ويجري أجره
+                </p>
+            </div>
+            <div class="decoration" aria-hidden="true">
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+            </div>
+        </section>
+        
+        <!-- اختيار الحالة الشعورية -->
+        <section class="emotion-section" aria-labelledby="emotions-title">
+            <h2 id="emotions-title" class="section-title">كيف تشعر الآن؟</h2>
+            <div class="emotions-grid" id="emotions-grid" role="list">
+                <!-- سيتم تعبئتها بواسطة الجافاسكريبت -->
+            </div>
+        </section>
+        
+        <!-- النتيجة -->
+        <section class="result-section" id="result-section" style="display: none;" aria-labelledby="result-title" role="region">
+            <div class="result-card">
+                <div class="result-header">
+                    <h3 id="result-title" class="result-title">إليك أثرك اليوم</h3>
+                    <button class="close-result" id="close-result" aria-label="إغلاق النتيجة">
+                        <i class="fas fa-times" aria-hidden="true"></i>
+                    </button>
+                </div>
+                
+                <div class="result-content">
+                    <!-- الحالة الشعورية المختارة -->
+                    <div class="emotion-badge" id="selected-emotion-badge" role="status">
+                        <i class="fas fa-heart" aria-hidden="true"></i>
+                        <span id="selected-emotion">سعيد</span>
+                    </div>
+                    
+                    <!-- الآية أو الحديث -->
+                    <article class="verse-card">
+                        <div class="verse-icon" aria-hidden="true">
+                            <i class="fas fa-book-quran"></i>
+                        </div>
+                        <div class="verse-content">
+                            <blockquote>
+                                <p class="verse-text" id="verse-text">
+                                    "وَلَا تَحْسَبَنَّ اللَّهَ غَافِلًا عَمَّا يَعْمَلُ الظَّالِمُونَ إِنَّمَا يُؤَخِّرُهُمْ لِيَوْمٍ تَشْخَصُ فِيهِ الْأَبْصَارُ"
+                                </p>
+                            </blockquote>
+                            <p class="verse-source" id="verse-source">سورة إبراهيم - الآية 42</p>
+                        </div>
+                    </article>
+                    
+                    <!-- التحدي العملي -->
+                    <article class="challenge-card">
+                        <div class="challenge-icon" aria-hidden="true">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="challenge-content">
+                            <h4 class="challenge-title">التحدي العملي</h4>
+                            <p class="challenge-text" id="challenge-text">
+                                اتصل بوالديك واطلب دعاءهم، أو تصدق ولو بقليل مما رزقك الله.
+                            </p>
+                            <div class="challenge-actions">
+                                <button class="challenge-btn primary" id="complete-challenge">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    <span>أكملت التحدي</span>
+                                </button>
+                                <button class="challenge-btn secondary" id="new-challenge">
+                                    <i class="fas fa-redo" aria-hidden="true"></i>
+                                    <span>تحدي آخر</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- رسالة تشجيعية -->
+                    <div class="encouragement" role="complementary">
+                        <p class="encouragement-text">
+                            <span id="encouragement-text">"إن الله لا يضيع أجر من أحسن عملاً"</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- معلومات عن الحسنات -->
+        <section class="info-section" aria-labelledby="info-title">
+            <div class="info-card">
+                <div class="info-icon" aria-hidden="true">
+                    <i class="fas fa-seedling"></i>
+                </div>
+                <div class="info-content">
+                    <h3 id="info-title" class="info-title">كيف يتحول الأثر إلى حسنات؟</h3>
+                    <p class="info-text">كل عمل صالح تكمله يتحول إلى حسنة تضاف إلى رصيدك. بعض الأعمال تستمر حسناتها حتى بعد مماتك إذا كان أثرها باقياً، كالصدقة الجارية والعلم النافع.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- الفوتر -->
+        <footer class="app-footer" role="contentinfo">
+            <p class="footer-text">أثر - تطبيق لتحويل المشاعر إلى عمل صالح</p>
+            <p class="footer-verse">"وَمَا تُقَدِّمُوا لِأَنفُسِكُم مِّنْ خَيْرٍ تَجِدُوهُ عِندَ اللَّهِ"</p>
+            <p class="footer-copyright" style="margin-top: 10px; font-size: 13px; opacity: 0.7;">
+                © 2023 أثر. جميع الحقوق محفوظة.
+            </p>
+        </footer>
+    </div>
+
+    <!-- الجافاسكريبت -->
+    <script src="script.js" defer></script>
+    
+    <!-- تحليلات بسيطة -->
+    <script>
+        // تتبع زيارات الصفحة
+        window.addEventListener('load', function() {
+            const pageVisits = parseInt(localStorage.getItem('atharPageVisits') || '0') + 1;
+            localStorage.setItem('atharPageVisits', pageVisits.toString());
+            
+            // تتبع وقت التحميل
+            const loadTime = performance.now();
+            console.log(`زمن تحميل الصفحة: ${loadTime.toFixed(2)}ms`);
+        });
+    </script>
+</body>
+</html>

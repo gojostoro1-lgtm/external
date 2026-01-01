@@ -1,0 +1,27 @@
+{
+  "name": "أثر - Athar",
+  "short_name": "أثر",
+  "description": "حوّل مشاعرك اليومية إلى عمل صالح مع تطبيق أثر",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#0a5c36",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "productivity", "education"],
+  "lang": "ar",
+  "dir": "rtl"
+}
